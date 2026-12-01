@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container mt-12 pt-12">
+        <div class="row">
+            <div class="md:col-10 m-auto">
+                <h1 class="text-center">Conver Dollar To L.E</h1>
+                <form action="" onsubmit="return converValue()">
+                    <input type="text" id="dollar" name="dollar" class="form-control my-8 " placeholder="Enter Amount of Dollar">
+                    <input type="submit" value="Conver" id="submit"  class="form-control btn-solid theme-info fw-bold">
+                </form>
+                <h3 id="result" class="mt-8 text-center fg-info fw-bold"></h3>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
